@@ -1,4 +1,4 @@
-# Pulse
+# Assessment
 
 Run `npm start` with Node.js 22 and open http://127.0.0.1:3000. No dependencies or install step. Run `npm test` for cleaning, metric, threshold and regression checks.
 
